@@ -1,0 +1,642 @@
+{
+  "xapkstudio": {
+    "slug": "xapkstudio",
+    "name_ar": "فاحص وحافظ حزم APK و XAPK",
+    "name_en": "XAPK & Split APK Inspector",
+    "bundle_id": "com.elnemer.uptodown.xapkstudio",
+    "perms": [],
+    "bg_audio": false
+  },
+  "archivedual": {
+    "slug": "archivedual",
+    "name_ar": "مدير الملفات المضغوطة المزدوج",
+    "name_en": "ArchiveMaster Dual ZIP Lab",
+    "bundle_id": "com.elnemer.uptodown.archivedual",
+    "perms": [],
+    "bg_audio": false
+  },
+  "dupclean": {
+    "slug": "dupclean",
+    "name_ar": "كاشف الملفات المكررة والمساحة",
+    "name_en": "DupMedia & Storage Vault",
+    "bundle_id": "com.elnemer.uptodown.dupclean",
+    "perms": [],
+    "bg_audio": false
+  },
+  "deviceaudit": {
+    "slug": "deviceaudit",
+    "name_ar": "الإعدادات المخفية وفحص الهاتف",
+    "name_en": "Hidden Settings & HW Audit",
+    "bundle_id": "com.elnemer.uptodown.deviceaudit",
+    "perms": [],
+    "bg_audio": false
+  },
+  "shrinkvid": {
+    "slug": "shrinkvid",
+    "name_ar": "تقليص وقص الفيديو السريع",
+    "name_en": "ShrinkVid Clip & Size Lab",
+    "bundle_id": "com.elnemer.uptodown.shrinkvid",
+    "perms": [],
+    "bg_audio": false
+  },
+  "wavecut": {
+    "slug": "wavecut",
+    "name_ar": "صانع النغمات والموجات الصوتية",
+    "name_en": "WaveCut Ringtone & Synth",
+    "bundle_id": "com.elnemer.uptodown.wavecut",
+    "perms": [],
+    "bg_audio": false
+  },
+  "subsync": {
+    "slug": "subsync",
+    "name_ar": "مزامنة ومحرر ملفات الترجمة",
+    "name_en": "SubSync SRT & Video Studio",
+    "bundle_id": "com.elnemer.uptodown.subsync",
+    "perms": [],
+    "bg_audio": false
+  },
+  "cleanvoice": {
+    "slug": "cleanvoice",
+    "name_ar": "مفكرة المحاضرات الصوتية الذكية",
+    "name_en": "CleanVoice Lecture & Memo",
+    "bundle_id": "com.elnemer.uptodown.cleanvoice",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pingshield": {
+    "slug": "pingshield",
+    "name_ar": "مسرع وفاحص DNS وبنج الألعاب",
+    "name_en": "PingShield DNS Game Tester",
+    "bundle_id": "com.elnemer.uptodown.pingshield",
+    "perms": [],
+    "bg_audio": false
+  },
+  "wifiradar": {
+    "slug": "wifiradar",
+    "name_ar": "رادار الواي فاي وفاحص الشبكة",
+    "name_en": "WiFi Radar & IP Net Tools",
+    "bundle_id": "com.elnemer.uptodown.wifiradar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "localdrop": {
+    "slug": "localdrop",
+    "name_ar": "نقل الملفات بالواي فاي الفوري",
+    "name_en": "LocalDrop Wi-Fi File Server",
+    "bundle_id": "com.elnemer.uptodown.localdrop",
+    "perms": [],
+    "bg_audio": false
+  },
+  "idcutout": {
+    "slug": "idcutout",
+    "name_ar": "صور الهوية وتفريغ الخلفية",
+    "name_en": "IDPhoto & Backdrop Cutout",
+    "bundle_id": "com.elnemer.uptodown.idcutout",
+    "perms": [],
+    "bg_audio": false
+  },
+  "thumbcraft": {
+    "slug": "thumbcraft",
+    "name_ar": "مصمم الصور المصغرة والخطوط",
+    "name_en": "ThumbCraft Poster & 3D Text",
+    "bundle_id": "com.elnemer.uptodown.thumbcraft",
+    "perms": [],
+    "bg_audio": false
+  },
+  "vaultscan": {
+    "slug": "vaultscan",
+    "name_ar": "ماسح وتوقيع ملفات PDF أوفلاين",
+    "name_en": "VaultScan Offline PDF Sign",
+    "bundle_id": "com.elnemer.uptodown.vaultscan",
+    "perms": [],
+    "bg_audio": false
+  },
+  "retrofix": {
+    "slug": "retrofix",
+    "name_ar": "ترميم وتصفية الصور القديمة",
+    "name_en": "RetroFix Old Photo Restore",
+    "bundle_id": "com.elnemer.uptodown.retrofix",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pocketarcade": {
+    "slug": "pocketarcade",
+    "name_ar": "صندوق ألعاب الأوفلاين الشامل",
+    "name_en": "PocketArcade Offline Games",
+    "bundle_id": "com.elnemer.uptodown.pocketarcade",
+    "perms": [],
+    "bg_audio": false
+  },
+  "sandblast": {
+    "slug": "sandblast",
+    "name_ar": "لغز الرمل المتدفق والبلوكات",
+    "name_en": "SandBlast Physics Puzzle",
+    "bundle_id": "com.elnemer.uptodown.sandblast",
+    "perms": [],
+    "bg_audio": false
+  },
+  "partyduel": {
+    "slug": "partyduel",
+    "name_ar": "تحدي لاعبين بدون إنترنت",
+    "name_en": "PartyDuel 2-Player Offline",
+    "bundle_id": "com.elnemer.uptodown.partyduel",
+    "perms": [],
+    "bg_audio": false
+  },
+  "focusdock": {
+    "slug": "focusdock",
+    "name_ar": "واجهة التركيز والوضع المبسط",
+    "name_en": "PureBlack Focus & Easy Hub",
+    "bundle_id": "com.elnemer.uptodown.focusdock",
+    "perms": [],
+    "bg_audio": false
+  },
+  "tvremote": {
+    "slug": "tvremote",
+    "name_ar": "ريموت التلفاز الذكي والواي فاي",
+    "name_en": "SmartTV Touchpad & IR Hub",
+    "bundle_id": "com.elnemer.uptodown.tvremote",
+    "perms": [],
+    "bg_audio": false
+  },
+  "watersort": {
+    "slug": "watersort",
+    "name_ar": "لغز فرز السوائل الملونة",
+    "name_en": "WaterSort Neon Color Lab",
+    "bundle_id": "com.elnemer.uptodown.watersort",
+    "perms": [],
+    "bg_audio": false
+  },
+  "tilezen": {
+    "slug": "tilezen",
+    "name_ar": "تطابق البلاط الثلاثي أوفلاين",
+    "name_en": "TileTriple Mahjong Match",
+    "bundle_id": "com.elnemer.uptodown.tilezen",
+    "perms": [],
+    "bg_audio": false
+  },
+  "chessmaster": {
+    "slug": "chessmaster",
+    "name_ar": "الشطرنج الذكي بدون إنترنت",
+    "name_en": "Grandmaster Chess Offline",
+    "bundle_id": "com.elnemer.uptodown.chessmaster",
+    "perms": [],
+    "bg_audio": false
+  },
+  "cybertycoon": {
+    "slug": "cybertycoon",
+    "name_ar": "محاكي إمبراطورية السيرفرات",
+    "name_en": "ServerFarm Idle Tycoon",
+    "bundle_id": "com.elnemer.uptodown.cybertycoon",
+    "perms": [],
+    "bg_audio": false
+  },
+  "gifcraft": {
+    "slug": "gifcraft",
+    "name_ar": "صانع الصور المتحركة GIF",
+    "name_en": "AnimGIF & Frame Studio",
+    "bundle_id": "com.elnemer.uptodown.gifcraft",
+    "perms": [],
+    "bg_audio": false
+  },
+  "teleprompt": {
+    "slug": "teleprompt",
+    "name_ar": "ملقن الفيديو لصناع المحتوى",
+    "name_en": "VlogPrompt Script Scroller",
+    "bundle_id": "com.elnemer.uptodown.teleprompt",
+    "perms": [],
+    "bg_audio": false
+  },
+  "storygrid": {
+    "slug": "storygrid",
+    "name_ar": "دمج الصور وتقسيم الشبكة",
+    "name_en": "CollageGrid & 9-Cut Maker",
+    "bundle_id": "com.elnemer.uptodown.storygrid",
+    "perms": [],
+    "bg_audio": false
+  },
+  "exifscrub": {
+    "slug": "exifscrub",
+    "name_ar": "مسح بيانات الموقع من الصور",
+    "name_en": "PhotoPrivacy EXIF Scrubber",
+    "bundle_id": "com.elnemer.uptodown.exifscrub",
+    "perms": [],
+    "bg_audio": false
+  },
+  "permshield": {
+    "slug": "permshield",
+    "name_ar": "كاشف أذونات التطبيقات الخطرة",
+    "name_en": "AppPermission Risk Shield",
+    "bundle_id": "com.elnemer.uptodown.permshield",
+    "perms": [],
+    "bg_audio": false
+  },
+  "notifvault": {
+    "slug": "notifvault",
+    "name_ar": "خزنة النصوص والردود السريعة",
+    "name_en": "QuickSnippet & Paste Vault",
+    "bundle_id": "com.elnemer.uptodown.notifvault",
+    "perms": [],
+    "bg_audio": false
+  },
+  "wadirect": {
+    "slug": "wadirect",
+    "name_ar": "مراسلة فورية بدون حفظ الرقم",
+    "name_en": "DirectChat No-Save Dialer",
+    "bundle_id": "com.elnemer.uptodown.wadirect",
+    "perms": [],
+    "bg_audio": false
+  },
+  "watereject": {
+    "slug": "watereject",
+    "name_ar": "تنظيف سماعة الهاتف بالموجات",
+    "name_en": "WaterEject & Sonic Speaker",
+    "bundle_id": "com.elnemer.uptodown.watereject",
+    "perms": [],
+    "bg_audio": false
+  },
+  "speedread": {
+    "slug": "speedread",
+    "name_ar": "القارئ السريع للكتب والمقالات",
+    "name_en": "RSVP SpeedReader & EPUB",
+    "bundle_id": "com.elnemer.uptodown.speedread",
+    "perms": [],
+    "bg_audio": false
+  },
+  "srsdeck": {
+    "slug": "srsdeck",
+    "name_ar": "بطاقات المذاكرة بالتكرار الذكي",
+    "name_en": "RecallSRS Study Flashcards",
+    "bundle_id": "com.elnemer.uptodown.srsdeck",
+    "perms": [],
+    "bg_audio": false
+  },
+  "devpocket": {
+    "slug": "devpocket",
+    "name_ar": "محرر وفاحص JSON و Regex",
+    "name_en": "JSON, XML & Regex Workbench",
+    "bundle_id": "com.elnemer.uptodown.devpocket",
+    "perms": [],
+    "bg_audio": false
+  },
+  "quickinvoice": {
+    "slug": "quickinvoice",
+    "name_ar": "صانع الفواتير والإيصالات PDF",
+    "name_en": "Invoice & Receipt PDF Maker",
+    "bundle_id": "com.elnemer.uptodown.quickinvoice",
+    "perms": [],
+    "bg_audio": false
+  },
+  "navcompass": {
+    "slug": "navcompass",
+    "name_ar": "البوصلة المغناطيسية والملاحة",
+    "name_en": "Magnetic Compass & Sun Nav",
+    "bundle_id": "com.elnemer.uptodown.navcompass",
+    "perms": [],
+    "bg_audio": false
+  },
+  "tripsplit": {
+    "slug": "tripsplit",
+    "name_ar": "تقسيم مصاريف الرحلات والشركاء",
+    "name_en": "TripSplit Group Expenses",
+    "bundle_id": "com.elnemer.uptodown.tripsplit",
+    "perms": [],
+    "bg_audio": false
+  },
+  "bodyforge": {
+    "slug": "bodyforge",
+    "name_ar": "تمارين المنزل وحاسبة اللياقة",
+    "name_en": "BodyForge Home Workout Lab",
+    "bundle_id": "com.elnemer.uptodown.bodyforge",
+    "perms": [],
+    "bg_audio": false
+  },
+  "obdlookup": {
+    "slug": "obdlookup",
+    "name_ar": "قاموس أعطال السيارات وصيانتها",
+    "name_en": "OBD2 Fault Code & Car Log",
+    "bundle_id": "com.elnemer.uptodown.obdlookup",
+    "perms": [],
+    "bg_audio": false
+  },
+  "sudokuzen": {
+    "slug": "sudokuzen",
+    "name_ar": "سودوكو الذكية بدون إنترنت",
+    "name_en": "Sudoku Master & Pencil Lab",
+    "bundle_id": "com.elnemer.uptodown.sudokuzen",
+    "perms": [],
+    "bg_audio": false
+  },
+  "solitairepro": {
+    "slug": "solitairepro",
+    "name_ar": "سوليتير الكلاسيكية بدون نت",
+    "name_en": "Klondike Solitaire Offline",
+    "bundle_id": "com.elnemer.uptodown.solitairepro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "checkersai": {
+    "slug": "checkersai",
+    "name_ar": "الداما الذكية ضد الكمبيوتر",
+    "name_en": "Checkers & Draughts AI Pro",
+    "bundle_id": "com.elnemer.uptodown.checkersai",
+    "perms": [],
+    "bg_audio": false
+  },
+  "wordforge": {
+    "slug": "wordforge",
+    "name_ar": "لغز عجلة الكلمات المتقاطعة",
+    "name_en": "WordWheel Anagram Builder",
+    "bundle_id": "com.elnemer.uptodown.wordforge",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pixelforge": {
+    "slug": "pixelforge",
+    "name_ar": "رسام البكسل آرت والألعاب",
+    "name_en": "PixelArt 8-Bit Sprite Pad",
+    "bundle_id": "com.elnemer.uptodown.pixelforge",
+    "perms": [],
+    "bg_audio": false
+  },
+  "markshield": {
+    "slug": "markshield",
+    "name_ar": "حماية الصور بالعلامة المائية",
+    "name_en": "PhotoWatermark & Logo Tile",
+    "bundle_id": "com.elnemer.uptodown.markshield",
+    "perms": [],
+    "bg_audio": false
+  },
+  "memestage": {
+    "slug": "memestage",
+    "name_ar": "صانع الميمز والكوميكس السريع",
+    "name_en": "Meme & Comic Panel Studio",
+    "bundle_id": "com.elnemer.uptodown.memestage",
+    "perms": [],
+    "bg_audio": false
+  },
+  "imgconvert": {
+    "slug": "imgconvert",
+    "name_ar": "محول وضغط صيغ الصور الشامل",
+    "name_en": "ImageConverter PNG JPG WebP",
+    "bundle_id": "com.elnemer.uptodown.imgconvert",
+    "perms": [],
+    "bg_audio": false
+  },
+  "beatpad": {
+    "slug": "beatpad",
+    "name_ar": "صانع الإيقاعات والبيتس الصوتي",
+    "name_en": "NeonBeat 16-Step Drum Pad",
+    "bundle_id": "com.elnemer.uptodown.beatpad",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pianosynth": {
+    "slug": "pianosynth",
+    "name_ar": "بيانو وكيبورد موسيقي حقيقي",
+    "name_en": "PocketPiano & Synth Keys",
+    "bundle_id": "com.elnemer.uptodown.pianosynth",
+    "perms": [],
+    "bg_audio": false
+  },
+  "petwhistle": {
+    "slug": "petwhistle",
+    "name_ar": "صفارة تدريب الأليفة الترددية",
+    "name_en": "Ultrasonic Pet Whistle Lab",
+    "bundle_id": "com.elnemer.uptodown.petwhistle",
+    "perms": [],
+    "bg_audio": false
+  },
+  "ttsreader": {
+    "slug": "ttsreader",
+    "name_ar": "قارئ النصوص الصوتي بدون نت",
+    "name_en": "VoiceReader Offline TTS",
+    "bundle_id": "com.elnemer.uptodown.ttsreader",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pocketledger": {
+    "slug": "pocketledger",
+    "name_ar": "مدير المصروفات والميزانية",
+    "name_en": "MoneyVault Offline Budget",
+    "bundle_id": "com.elnemer.uptodown.pocketledger",
+    "perms": [],
+    "bg_audio": false
+  },
+  "medtracker": {
+    "slug": "medtracker",
+    "name_ar": "منظم مواعيد الأدوية والجرعات",
+    "name_en": "PillBox Dose & Refill Log",
+    "bundle_id": "com.elnemer.uptodown.medtracker",
+    "perms": [],
+    "bg_audio": false
+  },
+  "studypulse": {
+    "slug": "studypulse",
+    "name_ar": "عداد الامتحانات وحاسبة المعدل",
+    "name_en": "ExamCountdown & GPA Calc",
+    "bundle_id": "com.elnemer.uptodown.studypulse",
+    "perms": [],
+    "bg_audio": false
+  },
+  "subguard": {
+    "slug": "subguard",
+    "name_ar": "متابع الاشتراكات والضمانات",
+    "name_en": "SubGuard & Warranty Vault",
+    "bundle_id": "com.elnemer.uptodown.subguard",
+    "perms": [],
+    "bg_audio": false
+  },
+  "clearzoom": {
+    "slug": "clearzoom",
+    "name_ar": "مكبر القراءة عالي التباين",
+    "name_en": "HighContrast Zoom Reader",
+    "bundle_id": "com.elnemer.uptodown.clearzoom",
+    "perms": [],
+    "bg_audio": false
+  },
+  "worldtime": {
+    "slug": "worldtime",
+    "name_ar": "الساعة العالمية ومنسق المواعيد",
+    "name_en": "WorldClock & Timezone Meet",
+    "bundle_id": "com.elnemer.uptodown.worldtime",
+    "perms": [],
+    "bg_audio": false
+  },
+  "mdstudio": {
+    "slug": "mdstudio",
+    "name_ar": "محرر ماركداون وتصدير المقالات",
+    "name_en": "MarkNote Offline MD Studio",
+    "bundle_id": "com.elnemer.uptodown.mdstudio",
+    "perms": [],
+    "bg_audio": false
+  },
+  "spinwheel": {
+    "slug": "spinwheel",
+    "name_ar": "عجلة الحظ والقرعة العشوائية",
+    "name_en": "LuckyWheel Decision Spinner",
+    "bundle_id": "com.elnemer.uptodown.spinwheel",
+    "perms": [],
+    "bg_audio": false
+  },
+  "picrosszen": {
+    "slug": "picrosszen",
+    "name_ar": "ألغاز النونوغرام المنطقية",
+    "name_en": "Picross Nonogram Logic Art",
+    "bundle_id": "com.elnemer.uptodown.picrosszen",
+    "perms": [],
+    "bg_audio": false
+  },
+  "gomokuai": {
+    "slug": "gomokuai",
+    "name_ar": "لعبة خمسة في صف الذكية",
+    "name_en": "Gomoku Five-in-a-Row AI",
+    "bundle_id": "com.elnemer.uptodown.gomokuai",
+    "perms": [],
+    "bg_audio": false
+  },
+  "slide15": {
+    "slug": "slide15",
+    "name_ar": "لغز تحريك الأرقام الكلاسيكي",
+    "name_en": "Slide15 Speed Puzzle Pro",
+    "bundle_id": "com.elnemer.uptodown.slide15",
+    "perms": [],
+    "bg_audio": false
+  },
+  "mathsprint": {
+    "slug": "mathsprint",
+    "name_ar": "تحدي الحساب الذهني السريع",
+    "name_en": "MentalMath Blitz Trainer",
+    "bundle_id": "com.elnemer.uptodown.mathsprint",
+    "perms": [],
+    "bg_audio": false
+  },
+  "hydrotrack": {
+    "slug": "hydrotrack",
+    "name_ar": "متابع شرب الماء والترطيب",
+    "name_en": "HydroWave Daily Water Log",
+    "bundle_id": "com.elnemer.uptodown.hydrotrack",
+    "perms": [],
+    "bg_audio": false
+  },
+  "sleepcycle": {
+    "slug": "sleepcycle",
+    "name_ar": "حاسبة دورات النوم الصحي",
+    "name_en": "90Min Sleep Cycle Planner",
+    "bundle_id": "com.elnemer.uptodown.sleepcycle",
+    "perms": [],
+    "bg_audio": false
+  },
+  "chefscale": {
+    "slug": "chefscale",
+    "name_ar": "مضاعف مقادير الوصفات والخبز",
+    "name_en": "ChefScale Recipe & Pan Lab",
+    "bundle_id": "com.elnemer.uptodown.chefscale",
+    "perms": [],
+    "bg_audio": false
+  },
+  "smartcart": {
+    "slug": "smartcart",
+    "name_ar": "قائمة التسوق وحساب الفاتورة",
+    "name_en": "AisleCart Offline Grocery",
+    "bundle_id": "com.elnemer.uptodown.smartcart",
+    "perms": [],
+    "bg_audio": false
+  },
+  "packmaster": {
+    "slug": "packmaster",
+    "name_ar": "قائمة حقيبة السفر ووزن الطيران",
+    "name_en": "PackMaster Luggage & Weight",
+    "bundle_id": "com.elnemer.uptodown.packmaster",
+    "perms": [],
+    "bg_audio": false
+  },
+  "travelcalc": {
+    "slug": "travelcalc",
+    "name_ar": "محول عملات السفر بدون إنترنت",
+    "name_en": "OfflineFX Travel & Tip Calc",
+    "bundle_id": "com.elnemer.uptodown.travelcalc",
+    "perms": [],
+    "bg_audio": false
+  },
+  "scoredeck": {
+    "slug": "scoredeck",
+    "name_ar": "لوحة نتائج المباريات والحكم",
+    "name_en": "CourtScore Tabletop Referee",
+    "bundle_id": "com.elnemer.uptodown.scoredeck",
+    "perms": [],
+    "bg_audio": false
+  },
+  "parkpin": {
+    "slug": "parkpin",
+    "name_ar": "مفكرة موقف السيارة والعداد",
+    "name_en": "ParkMemo Garage & Timer",
+    "bundle_id": "com.elnemer.uptodown.parkpin",
+    "perms": [],
+    "bg_audio": false
+  },
+  "cvbuilder": {
+    "slug": "cvbuilder",
+    "name_ar": "صانع السيرة الذاتية PDF",
+    "name_en": "ATSClean Resume PDF Maker",
+    "bundle_id": "com.elnemer.uptodown.cvbuilder",
+    "perms": [],
+    "bg_audio": false
+  },
+  "csvpocket": {
+    "slug": "csvpocket",
+    "name_ar": "عارض ومحرر جداول CSV أوفلاين",
+    "name_en": "CSVPocket Offline Sheet Lab",
+    "bundle_id": "com.elnemer.uptodown.csvpocket",
+    "perms": [],
+    "bg_audio": false
+  },
+  "namestudio": {
+    "slug": "namestudio",
+    "name_ar": "تنظيم وإعادة تسمية الملفات",
+    "name_en": "BatchPack File Organizer",
+    "bundle_id": "com.elnemer.uptodown.namestudio",
+    "perms": [],
+    "bg_audio": false
+  },
+  "typesprint": {
+    "slug": "typesprint",
+    "name_ar": "اختبار سرعة الكتابة بالهاتف",
+    "name_en": "ThumbType WPM Speed Test",
+    "bundle_id": "com.elnemer.uptodown.typesprint",
+    "perms": [],
+    "bg_audio": false
+  },
+  "daycounter": {
+    "slug": "daycounter",
+    "name_ar": "عداد الأيام والمناسبات المهمة",
+    "name_en": "Milestone Days Since & Till",
+    "bundle_id": "com.elnemer.uptodown.daycounter",
+    "perms": [],
+    "bg_audio": false
+  },
+  "ledbanner": {
+    "slug": "ledbanner",
+    "name_ar": "شاشة الإعلانات المضيئة LED",
+    "name_en": "LED Scroller Concert Sign",
+    "bundle_id": "com.elnemer.uptodown.ledbanner",
+    "perms": [],
+    "bg_audio": false
+  },
+  "safezone": {
+    "slug": "safezone",
+    "name_ar": "دليل أبعاد الريلز والتيك توك",
+    "name_en": "Reels & Shorts SafeZone",
+    "bundle_id": "com.elnemer.uptodown.safezone",
+    "perms": [],
+    "bg_audio": false
+  },
+  "sosbeacon": {
+    "slug": "sosbeacon",
+    "name_ar": "منارة الطوارئ والوميض الضوئي",
+    "name_en": "ScreenSOS & Strobe Beacon",
+    "bundle_id": "com.elnemer.uptodown.sosbeacon",
+    "perms": [],
+    "bg_audio": false
+  }
+}
