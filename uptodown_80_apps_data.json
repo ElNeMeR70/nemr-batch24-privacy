@@ -638,5 +638,165 @@
     "bundle_id": "com.elnemer.uptodown.sosbeacon",
     "perms": [],
     "bg_audio": false
+  },
+  "adhkarvault": {
+    "slug": "adhkarvault",
+    "name_ar": "حصن المسلم والأذكار والسبحة",
+    "name_en": "Adhkar & Tasbih Muslim Vault",
+    "bundle_id": "com.elnemer.uptodown.adhkarvault",
+    "perms": [],
+    "bg_audio": false
+  },
+  "zakathisab": {
+    "slug": "zakathisab",
+    "name_ar": "حاسبة الزكاة والمواريث والذهب",
+    "name_en": "Zakat, Gold & Mirath Calc",
+    "bundle_id": "com.elnemer.uptodown.zakathisab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "hijritaqwim": {
+    "slug": "hijritaqwim",
+    "name_ar": "التقويم الهجري وحساب العمر",
+    "name_en": "Hijri Calendar & Age Studio",
+    "bundle_id": "com.elnemer.uptodown.hijritaqwim",
+    "perms": [],
+    "bg_audio": false
+  },
+  "kalimatgrid": {
+    "slug": "kalimatgrid",
+    "name_ar": "كلمات وفوازير وأمثال عربية",
+    "name_en": "Kalimat Arabic Word & Riddles",
+    "bundle_id": "com.elnemer.uptodown.kalimatgrid",
+    "perms": [],
+    "bg_audio": false
+  },
+  "zakhrafapro": {
+    "slug": "zakhrafapro",
+    "name_ar": "زخرفة النصوص والأسماء العربية",
+    "name_en": "Arabic Zakhrafa & Bio Styler",
+    "bundle_id": "com.elnemer.uptodown.zakhrafapro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "daftarjameya": {
+    "slug": "daftarjameya",
+    "name_ar": "دفتر الجمعيات والديون والمصروف",
+    "name_en": "Jameya, Debts & Ledger AR",
+    "bundle_id": "com.elnemer.uptodown.daftarjameya",
+    "perms": [],
+    "bg_audio": false
+  },
+  "sofratmatbakh": {
+    "slug": "sofratmatbakh",
+    "name_ar": "سفرة المطبخ العربي بدون نت",
+    "name_en": "Sofra Arabic Recipes Offline",
+    "bundle_id": "com.elnemer.uptodown.sofratmatbakh",
+    "perms": [],
+    "bg_audio": false
+  },
+  "fushaacademy": {
+    "slug": "fushaacademy",
+    "name_ar": "قواعد النحو والإملاء والأمثال",
+    "name_en": "Arabic Grammar, Irab & Idioms",
+    "bundle_id": "com.elnemer.uptodown.fushaacademy",
+    "perms": [],
+    "bg_audio": false
+  },
+  "majlisgames": {
+    "slug": "majlisgames",
+    "name_ar": "ألعاب الجلسات وبرا السالفة",
+    "name_en": "Majlis Arabic Party Games",
+    "bundle_id": "com.elnemer.uptodown.majlisgames",
+    "perms": [],
+    "bg_audio": false
+  },
+  "tafawuqstudy": {
+    "slug": "tafawuqstudy",
+    "name_ar": "رفيق المذاكرة وجدول التفوق",
+    "name_en": "Tafawuq Arabic Study Planner",
+    "bundle_id": "com.elnemer.uptodown.tafawuqstudy",
+    "perms": [],
+    "bg_audio": false
+  },
+  "minesweeppro": {
+    "slug": "minesweeppro",
+    "name_ar": "كاسحة الألغام الاحترافية",
+    "name_en": "Minesweeper Pro No-Guess Grid",
+    "bundle_id": "com.elnemer.uptodown.minesweeppro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "neon2048lab": {
+    "slug": "neon2048lab",
+    "name_ar": "لعبة ٢٠٤٨ نيون ودمج الأرقام",
+    "name_en": "2048 Neon Undo & 5x5 Merge",
+    "bundle_id": "com.elnemer.uptodown.neon2048lab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "fleetcommand": {
+    "slug": "fleetcommand",
+    "name_ar": "معركة الأسطول البحري والرادار",
+    "name_en": "Naval Fleet Radar Battle AI",
+    "bundle_id": "com.elnemer.uptodown.fleetcommand",
+    "perms": [],
+    "bg_audio": false
+  },
+  "blockmatrix": {
+    "slug": "blockmatrix",
+    "name_ar": "ألغاز المكعبات ١٠×١٠ الكلاسيكية",
+    "name_en": "BlockMatrix 10x10 Line Blast",
+    "bundle_id": "com.elnemer.uptodown.blockmatrix",
+    "perms": [],
+    "bg_audio": false
+  },
+  "chordtuner": {
+    "slug": "chordtuner",
+    "name_ar": "أوتار الجيتار والمترونوم الصوتي",
+    "name_en": "Guitar Chords, Metronome & Pitch",
+    "bundle_id": "com.elnemer.uptodown.chordtuner",
+    "perms": [],
+    "bg_audio": false
+  },
+  "codeforge": {
+    "slug": "codeforge",
+    "name_ar": "مصمم الباركود وبطاقات التعريف",
+    "name_en": "Barcode & Matrix Tag Designer",
+    "bundle_id": "com.elnemer.uptodown.codeforge",
+    "perms": [],
+    "bg_audio": false
+  },
+  "cipherlab": {
+    "slug": "cipherlab",
+    "name_ar": "مختبر شفرة مورس والتشفير الرقمي",
+    "name_en": "Morse Audio, Flash & Cipher Lab",
+    "bundle_id": "com.elnemer.uptodown.cipherlab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "fastingpulse": {
+    "slug": "fastingpulse",
+    "name_ar": "متتبع الصيام المتقطع والسعرات",
+    "name_en": "16:8 Fasting & Macro Tracker",
+    "bundle_id": "com.elnemer.uptodown.fastingpulse",
+    "perms": [],
+    "bg_audio": false
+  },
+  "engcalcpro": {
+    "slug": "engcalcpro",
+    "name_ar": "الحاسبة العلمية والمصفوفات",
+    "name_en": "SciCalc Matrix, Roots & Units",
+    "bundle_id": "com.elnemer.uptodown.engcalcpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "streakgrid": {
+    "slug": "streakgrid",
+    "name_ar": "متتبع العادات اليومية الحراري",
+    "name_en": "HabitGrid 365 Streak Heatmap",
+    "bundle_id": "com.elnemer.uptodown.streakgrid",
+    "perms": [],
+    "bg_audio": false
   }
 }
