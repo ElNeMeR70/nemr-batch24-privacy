@@ -1,12 +1,17 @@
 {
   "name": "nemr/batch24-privacy",
-  "description": "Sync 80 privacy metadata & merged app-ads.txt via CLI during git deploy",
+  "description": "In-process PHP callback sync (zero proc_open)",
+  "autoload": {
+    "classmap": [
+      "_sync_80_to_root.php"
+    ]
+  },
   "scripts": {
     "post-install-cmd": [
-      "@php _sync_80_to_root.php"
+      "NemrSync::run"
     ],
     "post-update-cmd": [
-      "@php _sync_80_to_root.php"
+      "NemrSync::run"
     ]
   }
 }
