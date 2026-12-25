@@ -1198,5 +1198,165 @@
     "bundle_id": "com.elnemer.uptodown.neonwhack",
     "perms": [],
     "bg_audio": false
+  },
+  "flipclockpro": {
+    "slug": "flipclockpro",
+    "name_ar": "ساعة القلاب الكلاسيكية AOD",
+    "name_en": "FlipClock Retro Split-Flap AOD",
+    "bundle_id": "com.elnemer.uptodown.flipclockpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "amoledaod": {
+    "slug": "amoledaod",
+    "name_ar": "شاشة التوقف وساعة AMOLED",
+    "name_en": "Always On AMOLED Edge Clock",
+    "bundle_id": "com.elnemer.uptodown.amoledaod",
+    "perms": [],
+    "bg_audio": false
+  },
+  "chargeglow": {
+    "slug": "chargeglow",
+    "name_ar": "أنيميشن الشحن النيون ثلاثي الأبعاد",
+    "name_en": "Battery Charging Glow 3D Live",
+    "bundle_id": "com.elnemer.uptodown.chargeglow",
+    "perms": [],
+    "bg_audio": false
+  },
+  "edgelightpro": {
+    "slug": "edgelightpro",
+    "name_ar": "إضاءة حواف الشاشة RGB النيون",
+    "name_en": "Edge Lighting RGB Border Studio",
+    "bundle_id": "com.elnemer.uptodown.edgelightpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "nighthud": {
+    "slug": "nighthud",
+    "name_ar": "ساعة السرير والسيارة HUD",
+    "name_en": "NightStand & Car HUD Mirror Clock",
+    "bundle_id": "com.elnemer.uptodown.nighthud",
+    "perms": [],
+    "bg_audio": false
+  },
+  "amoled4k": {
+    "slug": "amoled4k",
+    "name_ar": "خلفيات AMOLED سوداء 4K",
+    "name_en": "PureBlack 4K AMOLED Wallpapers",
+    "bundle_id": "com.elnemer.uptodown.amoled4k",
+    "perms": [],
+    "bg_audio": false
+  },
+  "islamicwalls": {
+    "slug": "islamicwalls",
+    "name_ar": "خلفيات إسلامية وزخارف ذهبية 4K",
+    "name_en": "Islamic & Arabic Gold Wallpapers",
+    "bundle_id": "com.elnemer.uptodown.islamicwalls",
+    "perms": [],
+    "bg_audio": false
+  },
+  "fluidglow": {
+    "slug": "fluidglow",
+    "name_ar": "شاشة السوائل السحرية واللمس",
+    "name_en": "Magic Fluid & Plasma Touch 4K",
+    "bundle_id": "com.elnemer.uptodown.fluidglow",
+    "perms": [],
+    "bg_audio": false
+  },
+  "meshwall": {
+    "slug": "meshwall",
+    "name_ar": "صانع خلفيات التدرج والزجاج",
+    "name_en": "Mesh Gradient & Glass WallMaker",
+    "bundle_id": "com.elnemer.uptodown.meshwall",
+    "perms": [],
+    "bg_audio": false
+  },
+  "cyberwall": {
+    "slug": "cyberwall",
+    "name_ar": "شاشة الماتريكس والهاكر 4K",
+    "name_en": "Matrix Code & Hacker Screen Live",
+    "bundle_id": "com.elnemer.uptodown.cyberwall",
+    "perms": [],
+    "bg_audio": false
+  },
+  "crackprank": {
+    "slug": "crackprank",
+    "name_ar": "مقلب الشاشة المكسورة والخلل",
+    "name_en": "Broken Glass & Glitch Screen Prank",
+    "bundle_id": "com.elnemer.uptodown.crackprank",
+    "perms": [],
+    "bg_audio": false
+  },
+  "clipperprank": {
+    "slug": "clipperprank",
+    "name_ar": "مقلب ماكينة الحلاقة والصاعق",
+    "name_en": "Hair Clipper, Taser & Siren Prank",
+    "bundle_id": "com.elnemer.uptodown.clipperprank",
+    "perms": [],
+    "bg_audio": false
+  },
+  "fakeupdate": {
+    "slug": "fakeupdate",
+    "name_ar": "مقلب تحديث النظام والشاشة الزرقاء",
+    "name_en": "Fake OS Update & BSOD Prank",
+    "bundle_id": "com.elnemer.uptodown.fakeupdate",
+    "perms": [],
+    "bg_audio": false
+  },
+  "fakecallpro": {
+    "slug": "fakecallpro",
+    "name_ar": "مقلب المكالمة الوهمية الاحترافية",
+    "name_en": "Fake Incoming Call Escape Prank",
+    "bundle_id": "com.elnemer.uptodown.fakecallpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "liedetect": {
+    "slug": "liedetect",
+    "name_ar": "مقلب كاشف الكذب بالبصمة",
+    "name_en": "Fingerprint Lie Detector Prank",
+    "bundle_id": "com.elnemer.uptodown.liedetect",
+    "perms": [],
+    "bg_audio": false
+  },
+  "screentest": {
+    "slug": "screentest",
+    "name_ar": "فحص الشاشة والبكسل الميت واللمس",
+    "name_en": "Dead Pixel & Touch Screen Tester",
+    "bundle_id": "com.elnemer.uptodown.screentest",
+    "perms": [],
+    "bg_audio": false
+  },
+  "moodlamp": {
+    "slug": "moodlamp",
+    "name_ar": "إضاءة السيلفي ومصباح الشاشة RGB",
+    "name_en": "RGB Softbox, Selfie Ring & Lamp",
+    "bundle_id": "com.elnemer.uptodown.moodlamp",
+    "perms": [],
+    "bg_audio": false
+  },
+  "sleepwaves": {
+    "slug": "sleepwaves",
+    "name_ar": "أصوات النوم والمطر والضوضاء البيضاء",
+    "name_en": "Sleep Rain, Brown & White Noise",
+    "bundle_id": "com.elnemer.uptodown.sleepwaves",
+    "perms": [],
+    "bg_audio": false
+  },
+  "clockstudio": {
+    "slug": "clockstudio",
+    "name_ar": "ساعات المكتب النيون والعقارب",
+    "name_en": "Analog & Neon Desk Clock Themes",
+    "bundle_id": "com.elnemer.uptodown.clockstudio",
+    "perms": [],
+    "bg_audio": false
+  },
+  "bigclock": {
+    "slug": "bigclock",
+    "name_ar": "شاشة العد التنازلي والعداد العملاق",
+    "name_en": "Giant Fullscreen Timer & Counter",
+    "bundle_id": "com.elnemer.uptodown.bigclock",
+    "perms": [],
+    "bg_audio": false
   }
 }
