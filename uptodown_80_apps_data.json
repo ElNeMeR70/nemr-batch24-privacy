@@ -798,5 +798,405 @@
     "bundle_id": "com.elnemer.uptodown.streakgrid",
     "perms": [],
     "bg_audio": false
+  },
+  "dominosarab": {
+    "slug": "dominosarab",
+    "name_ar": "الدومينو العربي بدون نت",
+    "name_en": "Arab Dominoes Classic Offline",
+    "bundle_id": "com.elnemer.uptodown.dominosarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "balootscore": {
+    "slug": "balootscore",
+    "name_ar": "حاسبة البلوت والطرنيب والكونكان",
+    "name_en": "Baloot & Tarneeb Score Calc",
+    "bundle_id": "com.elnemer.uptodown.balootscore",
+    "perms": [],
+    "bg_audio": false
+  },
+  "milyoonquiz": {
+    "slug": "milyoonquiz",
+    "name_ar": "تحدي المليون الثقافي العربي",
+    "name_en": "Arab Millionaire Trivia Quiz",
+    "bundle_id": "com.elnemer.uptodown.milyoonquiz",
+    "perms": [],
+    "bg_audio": false
+  },
+  "snakesarab": {
+    "slug": "snakesarab",
+    "name_ar": "لعبة السلم والثعبان العربية",
+    "name_en": "Snakes & Ladders Arab Board",
+    "bundle_id": "com.elnemer.uptodown.snakesarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "xoarabpro": {
+    "slug": "xoarabpro",
+    "name_ar": "إكس أو المطورة ٥×٥ العربية",
+    "name_en": "XO Arab 3x3 & 5x5 Master AI",
+    "bundle_id": "com.elnemer.uptodown.xoarabpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "otobisgame": {
+    "slug": "otobisgame",
+    "name_ar": "لعبة أتوبيس كومبليت العربية",
+    "name_en": "Otobis Complete Arab Words",
+    "bundle_id": "com.elnemer.uptodown.otobisgame",
+    "perms": [],
+    "bg_audio": false
+  },
+  "flagsarab": {
+    "slug": "flagsarab",
+    "name_ar": "تحدي الأعلام والعواصم العربية",
+    "name_en": "Arab & World Flags Capitals",
+    "bundle_id": "com.elnemer.uptodown.flagsarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "memoryarab": {
+    "slug": "memoryarab",
+    "name_ar": "ذاكرة الصور والبطاقات العربية",
+    "name_en": "Arab Memory Cards Match",
+    "bundle_id": "com.elnemer.uptodown.memoryarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "kooraquiz": {
+    "slug": "kooraquiz",
+    "name_ar": "تحدي الكورة والملاعب العربية",
+    "name_en": "Arab Football & Penalty Quiz",
+    "bundle_id": "com.elnemer.uptodown.kooraquiz",
+    "perms": [],
+    "bg_audio": false
+  },
+  "matchstickar": {
+    "slug": "matchstickar",
+    "name_ar": "ألغاز أعواد الثقاب والذكاء",
+    "name_en": "Arab Matchstick Math Puzzles",
+    "bundle_id": "com.elnemer.uptodown.matchstickar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "fastnumar": {
+    "slug": "fastnumar",
+    "name_ar": "لعبة الترتيب السريع للأرقام",
+    "name_en": "Arab Schulte Speed Numbers",
+    "bundle_id": "com.elnemer.uptodown.fastnumar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "rpsduelar": {
+    "slug": "rpsduelar",
+    "name_ar": "حجر ورقة مقص وتحدي الـ ١٠",
+    "name_en": "Rock Paper Scissors Arab AI",
+    "bundle_id": "com.elnemer.uptodown.rpsduelar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "stroopar": {
+    "slug": "stroopar",
+    "name_ar": "لعبة الألوان السريعة ستروب",
+    "name_en": "Arab Color Reflex Brain Test",
+    "bundle_id": "com.elnemer.uptodown.stroopar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "hisabblitz": {
+    "slug": "hisabblitz",
+    "name_ar": "سباق الجمع والطرح الذهني",
+    "name_en": "Arab Mental Math Rush Blitz",
+    "bundle_id": "com.elnemer.uptodown.hisabblitz",
+    "perms": [],
+    "bg_audio": false
+  },
+  "wordsearchar": {
+    "slug": "wordsearchar",
+    "name_ar": "كلمة السر والبحث في الشبكة",
+    "name_en": "Arab Word Search 8x8 Grid",
+    "bundle_id": "com.elnemer.uptodown.wordsearchar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "geoarabpro": {
+    "slug": "geoarabpro",
+    "name_ar": "تحدي الجغرافيا وخريطة العالم",
+    "name_en": "Arab Geography World Atlas",
+    "bundle_id": "com.elnemer.uptodown.geoarabpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "kanzgrid": {
+    "slug": "kanzgrid",
+    "name_ar": "صائد الكنوز وكاسح الألغام",
+    "name_en": "Arab Treasure Minefield Grid",
+    "bundle_id": "com.elnemer.uptodown.kanzgrid",
+    "perms": [],
+    "bg_audio": false
+  },
+  "simonsoundar": {
+    "slug": "simonsoundar",
+    "name_ar": "لعبة الذاكرة الصوتية سيمون",
+    "name_en": "Arab Musical Simon Memory",
+    "bundle_id": "com.elnemer.uptodown.simonsoundar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "goldtimerar": {
+    "slug": "goldtimerar",
+    "name_ar": "تحدي التوقيت الذهبي بالمللي",
+    "name_en": "Arab Golden 10s Reflex Stop",
+    "bundle_id": "com.elnemer.uptodown.goldtimerar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "towerstackar": {
+    "slug": "towerstackar",
+    "name_ar": "برج الصناديق والتوازن العربي",
+    "name_en": "Arab Neon Tower Stacker",
+    "bundle_id": "com.elnemer.uptodown.towerstackar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "targetshotar": {
+    "slug": "targetshotar",
+    "name_ar": "قناص الأهداف السريع عربي",
+    "name_en": "Arab Rapid Target Sniper Tap",
+    "bundle_id": "com.elnemer.uptodown.targetshotar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "mazeescapear": {
+    "slug": "mazeescapear",
+    "name_ar": "مغامرة المتاهة الهاربة عربي",
+    "name_en": "Arab Procedural Maze Runner",
+    "bundle_id": "com.elnemer.uptodown.mazeescapear",
+    "perms": [],
+    "bg_audio": false
+  },
+  "detectivear": {
+    "slug": "detectivear",
+    "name_ar": "الألغاز البوليسية والمنطق",
+    "name_en": "Arab Detective Mystery Cases",
+    "bundle_id": "com.elnemer.uptodown.detectivear",
+    "perms": [],
+    "bg_audio": false
+  },
+  "islamicquizar": {
+    "slug": "islamicquizar",
+    "name_ar": "تحدي التاريخ والسيرة والثقافة",
+    "name_en": "Arab History & Seerah Quiz",
+    "bundle_id": "com.elnemer.uptodown.islamicquizar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "anagramar": {
+    "slug": "anagramar",
+    "name_ar": "سباق الكلمات المبعثرة عربي",
+    "name_en": "Arab Word Scramble Blitz",
+    "bundle_id": "com.elnemer.uptodown.anagramar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "brickneon": {
+    "slug": "brickneon",
+    "name_ar": "محطم الطوب النيون الكلاسيكي",
+    "name_en": "Brick Breaker Neon Arcade",
+    "bundle_id": "com.elnemer.uptodown.brickneon",
+    "perms": [],
+    "bg_audio": false
+  },
+  "connect4pro": {
+    "slug": "connect4pro",
+    "name_ar": "كونكت ٤ الذكية ضد الكمبيوتر",
+    "name_en": "Connect 4 Tactical AI Board",
+    "bundle_id": "com.elnemer.uptodown.connect4pro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "tetrixdrop": {
+    "slug": "tetrixdrop",
+    "name_ar": "المكعبات المتساقطة الكلاسيكية",
+    "name_en": "Falling Blocks Classic Pro",
+    "bundle_id": "com.elnemer.uptodown.tetrixdrop",
+    "perms": [],
+    "bg_audio": false
+  },
+  "mahjongzen": {
+    "slug": "mahjongzen",
+    "name_ar": "ماجونغ مطابقة البلاط الكلاسيكية",
+    "name_en": "Mahjong Tile Match Classic",
+    "bundle_id": "com.elnemer.uptodown.mahjongzen",
+    "perms": [],
+    "bg_audio": false
+  },
+  "othellopro": {
+    "slug": "othellopro",
+    "name_ar": "ريفيرسي وأوثيلو الاستراتيجية",
+    "name_en": "Reversi Othello Master AI",
+    "bundle_id": "com.elnemer.uptodown.othellopro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pegsolitaire": {
+    "slug": "pegsolitaire",
+    "name_ar": "سوليتير الأوتاد والذكاء",
+    "name_en": "Peg Solitaire Brain Board",
+    "bundle_id": "com.elnemer.uptodown.pegsolitaire",
+    "perms": [],
+    "bg_audio": false
+  },
+  "lightsoutpro": {
+    "slug": "lightsoutpro",
+    "name_ar": "إطفاء الأضواء المنطقية نيون",
+    "name_en": "Lights Out Neon Matrix",
+    "bundle_id": "com.elnemer.uptodown.lightsoutpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "codebreakpro": {
+    "slug": "codebreakpro",
+    "name_ar": "فك الشفرة اللونية الذكية",
+    "name_en": "Mastermind Codebreaker Logic",
+    "bundle_id": "com.elnemer.uptodown.codebreakpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "bubblechain": {
+    "slug": "bubblechain",
+    "name_ar": "فرقعة الفقاعات الملونة المتسلسلة",
+    "name_en": "Bubble Pop Color Chain",
+    "bundle_id": "com.elnemer.uptodown.bubblechain",
+    "perms": [],
+    "bg_audio": false
+  },
+  "neonjettap": {
+    "slug": "neonjettap",
+    "name_ar": "طائرة النيون وتخطي الحواجز",
+    "name_en": "Flappy Neon Jet Arcade",
+    "bundle_id": "com.elnemer.uptodown.neonjettap",
+    "perms": [],
+    "bg_audio": false
+  },
+  "snakeneon": {
+    "slug": "snakeneon",
+    "name_ar": "الثعبان النيون الكلاسيكي السريع",
+    "name_en": "Snake Neon Hyper Classic",
+    "bundle_id": "com.elnemer.uptodown.snakeneon",
+    "perms": [],
+    "bg_audio": false
+  },
+  "laserpong": {
+    "slug": "laserpong",
+    "name_ar": "تنس الليزر السريع ضد الذكاء",
+    "name_en": "Pong Laser Reflex Duel",
+    "bundle_id": "com.elnemer.uptodown.laserpong",
+    "perms": [],
+    "bg_audio": false
+  },
+  "spacedodge": {
+    "slug": "spacedodge",
+    "name_ar": "مناورة النيازك وسفينة الفضاء",
+    "name_en": "Asteroids Space Dodge Pro",
+    "bundle_id": "com.elnemer.uptodown.spacedodge",
+    "perms": [],
+    "bg_audio": false
+  },
+  "neonstacker": {
+    "slug": "neonstacker",
+    "name_ar": "بناء البرج النيون الفائق",
+    "name_en": "Tower Stacker 60FPS Neon",
+    "bundle_id": "com.elnemer.uptodown.neonstacker",
+    "perms": [],
+    "bg_audio": false
+  },
+  "floodfillpro": {
+    "slug": "floodfillpro",
+    "name_ar": "طوفان الألوان الاستراتيجي",
+    "name_en": "Color Flood Fill Strategy",
+    "bundle_id": "com.elnemer.uptodown.floodfillpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "hexamerge": {
+    "slug": "hexamerge",
+    "name_ar": "دمج الأرقام السداسية نيون",
+    "name_en": "Hexa Merge Number Puzzle",
+    "bundle_id": "com.elnemer.uptodown.hexamerge",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pipeflowpro": {
+    "slug": "pipeflowpro",
+    "name_ar": "توصيل الأنابيب وتدفق المياه",
+    "name_en": "Pipe Connect Flow Plumber",
+    "bundle_id": "com.elnemer.uptodown.pipeflowpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "dotsboxesai": {
+    "slug": "dotsboxesai",
+    "name_ar": "النقاط والمربعات الكلاسيكية",
+    "name_en": "Dots & Boxes Classic AI",
+    "bundle_id": "com.elnemer.uptodown.dotsboxesai",
+    "perms": [],
+    "bg_audio": false
+  },
+  "mancalapro": {
+    "slug": "mancalapro",
+    "name_ar": "لعبة المنقلة الاستراتيجية",
+    "name_en": "Mancala & Nim Strategy Board",
+    "bundle_id": "com.elnemer.uptodown.mancalapro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "blackjack21": {
+    "slug": "blackjack21",
+    "name_ar": "تحدي ٢١ للأوراق الكلاسيكية",
+    "name_en": "Blackjack 21 Offline Chips",
+    "bundle_id": "com.elnemer.uptodown.blackjack21",
+    "perms": [],
+    "bg_audio": false
+  },
+  "diceyacht": {
+    "slug": "diceyacht",
+    "name_ar": "نرد اليخت الخماسي الكلاسيكي",
+    "name_en": "Yacht 5-Dice Score Classic",
+    "bundle_id": "com.elnemer.uptodown.diceyacht",
+    "perms": [],
+    "bg_audio": false
+  },
+  "hangmanpro": {
+    "slug": "hangmanpro",
+    "name_ar": "لعبة تخمين الكلمات الإنجليزية",
+    "name_en": "Hangman Classic Word Rescue",
+    "bundle_id": "com.elnemer.uptodown.hangmanpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "wordlefive": {
+    "slug": "wordlefive",
+    "name_ar": "تخمين الكلمة الخماسية اليومية",
+    "name_en": "WordFive Unlimited 5-Letter",
+    "bundle_id": "com.elnemer.uptodown.wordlefive",
+    "perms": [],
+    "bg_audio": false
+  },
+  "reflexf1": {
+    "slug": "reflexf1",
+    "name_ar": "اختبار سرعة رد الفعل فورمولا",
+    "name_en": "Reaction Time F1 Reflex Lab",
+    "bundle_id": "com.elnemer.uptodown.reflexf1",
+    "perms": [],
+    "bg_audio": false
+  },
+  "neonwhack": {
+    "slug": "neonwhack",
+    "name_ar": "الضرب السريع نيون بليتز",
+    "name_en": "Whack-a-Mole Neon Blitz",
+    "bundle_id": "com.elnemer.uptodown.neonwhack",
+    "perms": [],
+    "bg_audio": false
   }
 }
