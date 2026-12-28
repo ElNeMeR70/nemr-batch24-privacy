@@ -1358,5 +1358,805 @@
     "bundle_id": "com.elnemer.uptodown.bigclock",
     "perms": [],
     "bg_audio": false
+  },
+  "koutscore": {
+    "slug": "koutscore",
+    "name_ar": "حاسبة كوت بو ستة والهند والرمي",
+    "name_en": "Kout Bo 6, Hand & Rummy Score",
+    "bundle_id": "com.elnemer.uptodown.koutscore",
+    "perms": [],
+    "bg_audio": false
+  },
+  "tharwaarab": {
+    "slug": "tharwaarab",
+    "name_ar": "إمبراطور العقارات والثروة",
+    "name_en": "Arab Property Tycoon Board",
+    "bundle_id": "com.elnemer.uptodown.tharwaarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "khamsaharuf": {
+    "slug": "khamsaharuf",
+    "name_ar": "خمن الكلمة الخماسية العربية",
+    "name_en": "Arab 5-Letter Word Guess",
+    "bundle_id": "com.elnemer.uptodown.khamsaharuf",
+    "perms": [],
+    "bg_audio": false
+  },
+  "haltaalamar": {
+    "slug": "haltaalamar",
+    "name_ar": "موسوعة هل تعلم وتحدي المعرفة",
+    "name_en": "Hal Taalam Arab Trivia Quiz",
+    "bundle_id": "com.elnemer.uptodown.haltaalamar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "tawlaarab": {
+    "slug": "tawlaarab",
+    "name_ar": "طاولة الزهر العربية الكلاسيكية",
+    "name_en": "Arab Backgammon Tawla Dice AI",
+    "bundle_id": "com.elnemer.uptodown.tawlaarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "fawazirramz": {
+    "slug": "fawazirramz",
+    "name_ar": "فوازير الإيموجي والألغاز المصورة",
+    "name_en": "Arab Emoji Riddles & Movies",
+    "bundle_id": "com.elnemer.uptodown.fawazirramz",
+    "perms": [],
+    "bg_audio": false
+  },
+  "masafaarab": {
+    "slug": "masafaarab",
+    "name_ar": "حاسبة المسافات والوقود والسفر",
+    "name_en": "Arab Fuel & Trip Cost Calc",
+    "bundle_id": "com.elnemer.uptodown.masafaarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "asabearab": {
+    "slug": "asabearab",
+    "name_ar": "أسرع أصابع وتحدي الكتابة عربي",
+    "name_en": "Arab Fast Typing WPM Duel",
+    "bundle_id": "com.elnemer.uptodown.asabearab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "dhakiraarab": {
+    "slug": "dhakiraarab",
+    "name_ar": "تدريب الذاكرة الخارقة والتركيز",
+    "name_en": "Arab Super Memory Matrix",
+    "bundle_id": "com.elnemer.uptodown.dhakiraarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "ashkalgeom": {
+    "slug": "ashkalgeom",
+    "name_ar": "ألغاز الأشكال والتانغرام العربي",
+    "name_en": "Arab Tangram Block Fit",
+    "bundle_id": "com.elnemer.uptodown.ashkalgeom",
+    "perms": [],
+    "bg_audio": false
+  },
+  "tajersooq": {
+    "slug": "tajersooq",
+    "name_ar": "محاكي التاجر وبورصة السلع",
+    "name_en": "Arab Market Trader Tycoon",
+    "bundle_id": "com.elnemer.uptodown.tajersooq",
+    "perms": [],
+    "bg_audio": false
+  },
+  "kalimatmuta": {
+    "slug": "kalimatmuta",
+    "name_ar": "شبكة الكلمات المتقاطعة العربية",
+    "name_en": "Arab Mini Crossword Grids",
+    "bundle_id": "com.elnemer.uptodown.kalimatmuta",
+    "perms": [],
+    "bg_audio": false
+  },
+  "sandooqser": {
+    "slug": "sandooqser",
+    "name_ar": "خزنة الأرقام وفك القفل السري",
+    "name_en": "Arab Safe Vault Code Cracker",
+    "bundle_id": "com.elnemer.uptodown.sandooqser",
+    "perms": [],
+    "bg_audio": false
+  },
+  "kahrabaarab": {
+    "slug": "kahrabaarab",
+    "name_ar": "حاسبة فاتورة الكهرباء والأجهزة",
+    "name_en": "Arab Electricity & Watt Calc",
+    "bundle_id": "com.elnemer.uptodown.kahrabaarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "aqarathisab": {
+    "slug": "aqarathisab",
+    "name_ar": "حاسبة الأقساط والتمويل والعقار",
+    "name_en": "Arab Loan, Rent & ROI Calc",
+    "bundle_id": "com.elnemer.uptodown.aqarathisab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "awzanarab": {
+    "slug": "awzanarab",
+    "name_ar": "محول الأوزان والمقاسات الشامل",
+    "name_en": "Arab Weights, Gold & Sizes",
+    "bundle_id": "com.elnemer.uptodown.awzanarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "daftaromala": {
+    "slug": "daftaromala",
+    "name_ar": "دفتر العملاء والأقساط التجاري",
+    "name_en": "Arab Customer Installment Log",
+    "bundle_id": "com.elnemer.uptodown.daftaromala",
+    "perms": [],
+    "bg_audio": false
+  },
+  "sihatiadat": {
+    "slug": "sihatiadat",
+    "name_ar": "متتبع الضغط والسكر والمؤشرات",
+    "name_en": "Arab Blood Pressure & Sugar",
+    "bundle_id": "com.elnemer.uptodown.sihatiadat",
+    "perms": [],
+    "bg_audio": false
+  },
+  "jadwalmadares": {
+    "slug": "jadwalmadares",
+    "name_ar": "جدول الحصص والواجبات المدرسي",
+    "name_en": "Arab School Timetable & Tasks",
+    "bundle_id": "com.elnemer.uptodown.jadwalmadares",
+    "perms": [],
+    "bg_audio": false
+  },
+  "tahadi2players": {
+    "slug": "tahadi2players",
+    "name_ar": "تحدي اللاعبين السريع على هاتف",
+    "name_en": "Arab 2-Player Split Reflex",
+    "bundle_id": "com.elnemer.uptodown.tahadi2players",
+    "perms": [],
+    "bg_audio": false
+  },
+  "seyanaarab": {
+    "slug": "seyanaarab",
+    "name_ar": "دفتر صيانة السيارة والزيت",
+    "name_en": "Arab Car Oil & Service Log",
+    "bundle_id": "com.elnemer.uptodown.seyanaarab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "abrajathar": {
+    "slug": "abrajathar",
+    "name_ar": "عجلة التحديات والأحكام الجماعية",
+    "name_en": "Arab Party Spin & Challenges",
+    "bundle_id": "com.elnemer.uptodown.abrajathar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "hisabbinayat": {
+    "slug": "hisabbinayat",
+    "name_ar": "حاسبة مواد البناء والتشطيبات",
+    "name_en": "Arab Paint, Tiles & Build Calc",
+    "bundle_id": "com.elnemer.uptodown.hisabbinayat",
+    "perms": [],
+    "bg_audio": false
+  },
+  "lughzarqam": {
+    "slug": "lughzarqam",
+    "name_ar": "هرم الأرقام المتسلسلة والمنطق",
+    "name_en": "Arab Number Pyramid Logic",
+    "bundle_id": "com.elnemer.uptodown.lughzarqam",
+    "perms": [],
+    "bg_audio": false
+  },
+  "saydalsamak": {
+    "slug": "saydalsamak",
+    "name_ar": "صائد الأسماك والغواص العربي",
+    "name_en": "Arab Deep Sea Fisher Arcade",
+    "bundle_id": "com.elnemer.uptodown.saydalsamak",
+    "perms": [],
+    "bg_audio": false
+  },
+  "djpadfx": {
+    "slug": "djpadfx",
+    "name_ar": "لوحة دي جي وإيقاعات إلكترونية",
+    "name_en": "EDM DJ Launchpad & Bass Synth",
+    "bundle_id": "com.elnemer.uptodown.djpadfx",
+    "perms": [],
+    "bg_audio": false
+  },
+  "binauralzen": {
+    "slug": "binauralzen",
+    "name_ar": "موجات التركيز والاسترخاء الصوتية",
+    "name_en": "Binaural Beats & Alpha Focus",
+    "bundle_id": "com.elnemer.uptodown.binauralzen",
+    "perms": [],
+    "bg_audio": false
+  },
+  "equalizerbass": {
+    "slug": "equalizerbass",
+    "name_ar": "فاحص الترددات والبيس العميق",
+    "name_en": "Bass Tone & Sub-Woofer Tester",
+    "bundle_id": "com.elnemer.uptodown.equalizerbass",
+    "perms": [],
+    "bg_audio": false
+  },
+  "dogcattranslator": {
+    "slug": "dogcattranslator",
+    "name_ar": "أصوات القطط والكلاب التفاعلية",
+    "name_en": "Pet Meow & Bark Soundboard",
+    "bundle_id": "com.elnemer.uptodown.dogcattranslator",
+    "perms": [],
+    "bg_audio": false
+  },
+  "airhornmeme": {
+    "slug": "airhornmeme",
+    "name_ar": "لوحة المؤثرات الصوتية وبوق الهواء",
+    "name_en": "Viral AirHorn & Meme SoundPad",
+    "bundle_id": "com.elnemer.uptodown.airhornmeme",
+    "perms": [],
+    "bg_audio": false
+  },
+  "cyberclock3d": {
+    "slug": "cyberclock3d",
+    "name_ar": "ساعة أنابيب النيون السايبر",
+    "name_en": "Nixie Tube & Cyber LED Clock",
+    "bundle_id": "com.elnemer.uptodown.cyberclock3d",
+    "perms": [],
+    "bg_audio": false
+  },
+  "lavafluid4k": {
+    "slug": "lavafluid4k",
+    "name_ar": "مصباح الحمم المضيئة وخلفيات 4K",
+    "name_en": "Lava Lamp & Neon Blob Live 4K",
+    "bundle_id": "com.elnemer.uptodown.lavafluid4k",
+    "perms": [],
+    "bg_audio": false
+  },
+  "starfield4k": {
+    "slug": "starfield4k",
+    "name_ar": "خلفيات الفضاء والنجوم ثلاثية الأبعاد",
+    "name_en": "3D Warp Starfield Space Wall",
+    "bundle_id": "com.elnemer.uptodown.starfield4k",
+    "perms": [],
+    "bg_audio": false
+  },
+  "retrowave4k": {
+    "slug": "retrowave4k",
+    "name_ar": "خلفيات ريترو ويف الثمانينات 4K",
+    "name_en": "Synthwave 80s Sunset Wall 4K",
+    "bundle_id": "com.elnemer.uptodown.retrowave4k",
+    "perms": [],
+    "bg_audio": false
+  },
+  "minimalwalls": {
+    "slug": "minimalwalls",
+    "name_ar": "خلفيات هندسية هادئة ومينيمال 4K",
+    "name_en": "Minimal Pastel & Geometric 4K",
+    "bundle_id": "com.elnemer.uptodown.minimalwalls",
+    "perms": [],
+    "bg_audio": false
+  },
+  "notchringbat": {
+    "slug": "notchringbat",
+    "name_ar": "حلقة طاقة البطارية حول الكاميرا",
+    "name_en": "Punch-Hole Battery Ring Studio",
+    "bundle_id": "com.elnemer.uptodown.notchringbat",
+    "perms": [],
+    "bg_audio": false
+  },
+  "telegraphkey": {
+    "slug": "telegraphkey",
+    "name_ar": "مفتاح التلغراف والراديو الكلاسيكي",
+    "name_en": "Vintage Telegraph & Radio Key",
+    "bundle_id": "com.elnemer.uptodown.telegraphkey",
+    "perms": [],
+    "bg_audio": false
+  },
+  "kalimbazen": {
+    "slug": "kalimbazen",
+    "name_ar": "آلة الكاليمبا الإفريقية ١٧ مفتاح",
+    "name_en": "17-Key Kalimba Thumb Piano",
+    "bundle_id": "com.elnemer.uptodown.kalimbazen",
+    "perms": [],
+    "bg_audio": false
+  },
+  "xylophonekids": {
+    "slug": "xylophonekids",
+    "name_ar": "إكسيليفون وماريمبا موسيقية ملونة",
+    "name_en": "Rainbow Xylophone & Marimba",
+    "bundle_id": "com.elnemer.uptodown.xylophonekids",
+    "perms": [],
+    "bg_audio": false
+  },
+  "oscilloscopelab": {
+    "slug": "oscilloscopelab",
+    "name_ar": "راسم الموجات ومولد الترددات",
+    "name_en": "Audio Wave & Tone Oscilloscope",
+    "bundle_id": "com.elnemer.uptodown.oscilloscopelab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "emfghostsim": {
+    "slug": "emfghostsim",
+    "name_ar": "رادار المجال المغناطيسي الترفيهي",
+    "name_en": "EMF Magnetometer & Radar Sim",
+    "bundle_id": "com.elnemer.uptodown.emfghostsim",
+    "perms": [],
+    "bg_audio": false
+  },
+  "metaldetectpro": {
+    "slug": "metaldetectpro",
+    "name_ar": "كاشف المعادن والمجال المغناطيسي",
+    "name_en": "Magnetic Metal & Stud Finder",
+    "bundle_id": "com.elnemer.uptodown.metaldetectpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "bubblelevel3d": {
+    "slug": "bubblelevel3d",
+    "name_ar": "ميزان المياه وقياس الزوايا الدقيق",
+    "name_en": "Spirit Bubble Level & Angle",
+    "bundle_id": "com.elnemer.uptodown.bubblelevel3d",
+    "perms": [],
+    "bg_audio": false
+  },
+  "vibromassager": {
+    "slug": "vibromassager",
+    "name_ar": "أنماط الاهتزاز والاسترخاء الذكية",
+    "name_en": "Haptic Vibration Pattern Lab",
+    "bundle_id": "com.elnemer.uptodown.vibromassager",
+    "perms": [],
+    "bg_audio": false
+  },
+  "breathboxzen": {
+    "slug": "breathboxzen",
+    "name_ar": "مدرب التنفس العميق والاسترخاء",
+    "name_en": "4-7-8 Box Breathing Visualizer",
+    "bundle_id": "com.elnemer.uptodown.breathboxzen",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pomodorolofi": {
+    "slug": "pomodorolofi",
+    "name_ar": "موسيقى التركيز الهادئة ومؤقت العمل",
+    "name_en": "Ambient Focus Synth & Timer",
+    "bundle_id": "com.elnemer.uptodown.pomodorolofi",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pixelbannerled": {
+    "slug": "pixelbannerled",
+    "name_ar": "لوحة البكسل المضيئة والشعارات",
+    "name_en": "Pixel Matrix Emoji & LED Sign",
+    "bundle_id": "com.elnemer.uptodown.pixelbannerled",
+    "perms": [],
+    "bg_audio": false
+  },
+  "glitchartcam": {
+    "slug": "glitchartcam",
+    "name_ar": "تأثيرات الجليتش والكاسيت للصور",
+    "name_en": "RGB Glitch & VHS Photo Filter",
+    "bundle_id": "com.elnemer.uptodown.glitchartcam",
+    "perms": [],
+    "bg_audio": false
+  },
+  "halftoneart": {
+    "slug": "halftoneart",
+    "name_ar": "تحويل الصور لفن البوب ورموز ASCII",
+    "name_en": "PopArt Halftone & ASCII Photo",
+    "bundle_id": "com.elnemer.uptodown.halftoneart",
+    "perms": [],
+    "bg_audio": false
+  },
+  "neonposterpro": {
+    "slug": "neonposterpro",
+    "name_ar": "تصميم لافتات واقتباسات النيون",
+    "name_en": "Neon Sign & Glow Quote Maker",
+    "bundle_id": "com.elnemer.uptodown.neonposterpro",
+    "perms": [],
+    "bg_audio": false
+  },
+  "pinballneon": {
+    "slug": "pinballneon",
+    "name_ar": "بينبول النيون السايبر الكلاسيكي",
+    "name_en": "Neon Cyber Pinball Bumpers",
+    "bundle_id": "com.elnemer.uptodown.pinballneon",
+    "perms": [],
+    "bg_audio": false
+  },
+  "airhockeyduel": {
+    "slug": "airhockeyduel",
+    "name_ar": "هوكي الهواء المضيء السريع",
+    "name_en": "Glow Air Hockey 60FPS Duel",
+    "bundle_id": "com.elnemer.uptodown.airhockeyduel",
+    "perms": [],
+    "bg_audio": false
+  },
+  "fruitblade": {
+    "slug": "fruitblade",
+    "name_ar": "سيف النيون وتقطيع الكرات السريع",
+    "name_en": "Neon Blade Orb Slicer Blitz",
+    "bundle_id": "com.elnemer.uptodown.fruitblade",
+    "perms": [],
+    "bg_audio": false
+  },
+  "helixdrop2d": {
+    "slug": "helixdrop2d",
+    "name_ar": "كرة القفز وتحطيم الأبراج اللولبية",
+    "name_en": "Helix Bounce Tower Drop 60FPS",
+    "bundle_id": "com.elnemer.uptodown.helixdrop2d",
+    "perms": [],
+    "bg_audio": false
+  },
+  "knifetarget": {
+    "slug": "knifetarget",
+    "name_ar": "رمي السكاكين على العجلة الدوارة",
+    "name_en": "Spinning Wheel Knife Throw",
+    "bundle_id": "com.elnemer.uptodown.knifetarget",
+    "perms": [],
+    "bg_audio": false
+  },
+  "ballsortzen": {
+    "slug": "ballsortzen",
+    "name_ar": "ترتيب الكرات الملونة في الأنابيب",
+    "name_en": "Neon Ball Sort Tube Puzzle",
+    "bundle_id": "com.elnemer.uptodown.ballsortzen",
+    "perms": [],
+    "bg_audio": false
+  },
+  "unblockcar": {
+    "slug": "unblockcar",
+    "name_ar": "إخراج السيارة وفك زحام الموقف",
+    "name_en": "Traffic Escape Unblock Slide",
+    "bundle_id": "com.elnemer.uptodown.unblockcar",
+    "perms": [],
+    "bg_audio": false
+  },
+  "sokobanbox": {
+    "slug": "sokobanbox",
+    "name_ar": "سوكوبان دفع الصناديق الذكي",
+    "name_en": "Warehouse Box Push Sokoban 30",
+    "bundle_id": "com.elnemer.uptodown.sokobanbox",
+    "perms": [],
+    "bg_audio": false
+  },
+  "kakurosum": {
+    "slug": "kakurosum",
+    "name_ar": "ألغاز كاكورو ومجاميع الشبكة",
+    "name_en": "Cross-Sum Kakuro Math Grids",
+    "bundle_id": "com.elnemer.uptodown.kakurosum",
+    "perms": [],
+    "bg_audio": false
+  },
+  "futoshikigrid": {
+    "slug": "futoshikigrid",
+    "name_ar": "ألغاز فوتوشيكي والمتباينات المنطقية",
+    "name_en": "Futoshiki Inequality Logic Pro",
+    "bundle_id": "com.elnemer.uptodown.futoshikigrid",
+    "perms": [],
+    "bg_audio": false
+  },
+  "hitorishade": {
+    "slug": "hitorishade",
+    "name_ar": "ألغاز هيتوري وتظليل الأرقام",
+    "name_en": "Hitori Number Shade Deduction",
+    "bundle_id": "com.elnemer.uptodown.hitorishade",
+    "perms": [],
+    "bg_audio": false
+  },
+  "bridgeshashi": {
+    "slug": "bridgeshashi",
+    "name_ar": "توصيل جسور الجزر المنطقية هاشي",
+    "name_en": "Hashi Island Bridges Connect",
+    "bundle_id": "com.elnemer.uptodown.bridgeshashi",
+    "perms": [],
+    "bg_audio": false
+  },
+  "queens8chess": {
+    "slug": "queens8chess",
+    "name_ar": "لغز الملكات الثماني وجولة الحصان",
+    "name_en": "8-Queens & Knight Tour Logic",
+    "bundle_id": "com.elnemer.uptodown.queens8chess",
+    "perms": [],
+    "bg_audio": false
+  },
+  "towerhanoi": {
+    "slug": "towerhanoi",
+    "name_ar": "أبراج هانوي الكلاسيكية للأقراص",
+    "name_en": "Tower of Hanoi Ring Master",
+    "bundle_id": "com.elnemer.uptodown.towerhanoi",
+    "perms": [],
+    "bg_audio": false
+  },
+  "freecellzen": {
+    "slug": "freecellzen",
+    "name_ar": "فري سيل سوليتير الأوراق الكلاسيكية",
+    "name_en": "FreeCell Solitaire Card Pro",
+    "bundle_id": "com.elnemer.uptodown.freecellzen",
+    "perms": [],
+    "bg_audio": false
+  },
+  "memoryseq9": {
+    "slug": "memoryseq9",
+    "name_ar": "اختبار الذاكرة البصرية الفائقة",
+    "name_en": "Chimp Test & Visual Memory",
+    "bundle_id": "com.elnemer.uptodown.memoryseq9",
+    "perms": [],
+    "bg_audio": false
+  },
+  "gravityrunner": {
+    "slug": "gravityrunner",
+    "name_ar": "عداء الجاذبية المقلوبة السريع",
+    "name_en": "Gravity Flip Cyber Runner",
+    "bundle_id": "com.elnemer.uptodown.gravityrunner",
+    "perms": [],
+    "bg_audio": false
+  },
+  "orbitdefender": {
+    "slug": "orbitdefender",
+    "name_ar": "درع الكوكب ومدفع المدار الفضائي",
+    "name_en": "Planet Shield Orbit Turret",
+    "bundle_id": "com.elnemer.uptodown.orbitdefender",
+    "perms": [],
+    "bg_audio": false
+  },
+  "brickshoot2048": {
+    "slug": "brickshoot2048",
+    "name_ar": "إطلاق ودمج أعمدة الأرقام ٢٠٤٨",
+    "name_en": "Merge Number Column 2048",
+    "bundle_id": "com.elnemer.uptodown.brickshoot2048",
+    "perms": [],
+    "bg_audio": false
+  },
+  "match3jewel": {
+    "slug": "match3jewel",
+    "name_ar": "تبديل ومطابقة الجواهر الثلاثية",
+    "name_en": "Jewel Swap Match-3 Cascade",
+    "bundle_id": "com.elnemer.uptodown.match3jewel",
+    "perms": [],
+    "bg_audio": false
+  },
+  "ludooffline": {
+    "slug": "ludooffline",
+    "name_ar": "لودو النرد الكلاسيكية بدون نت",
+    "name_en": "Ludo 4-Corner Classic Dice AI",
+    "bundle_id": "com.elnemer.uptodown.ludooffline",
+    "perms": [],
+    "bg_audio": false
+  },
+  "ninecheckers": {
+    "slug": "ninecheckers",
+    "name_ar": "لعبة الطاحونة الاستراتيجية تسعة",
+    "name_en": "Nine Men's Morris Mill AI",
+    "bundle_id": "com.elnemer.uptodown.ninecheckers",
+    "perms": [],
+    "bg_audio": false
+  },
+  "hexboardai": {
+    "slug": "hexboardai",
+    "name_ar": "توصيل المسار السداسي الاستراتيجي",
+    "name_en": "Hex Path Connection Board AI",
+    "bundle_id": "com.elnemer.uptodown.hexboardai",
+    "perms": [],
+    "bg_audio": false
+  },
+  "patternblitz": {
+    "slug": "patternblitz",
+    "name_ar": "سرعة النقر والأنماط المضيئة ٤×٤",
+    "name_en": "4x4 Speed Pattern Tap Blitz",
+    "bundle_id": "com.elnemer.uptodown.patternblitz",
+    "perms": [],
+    "bg_audio": false
+  },
+  "lunarlander2d": {
+    "slug": "lunarlander2d",
+    "name_ar": "هبوط المركبة القمرية الفيزيائي",
+    "name_en": "Thruster Lunar Lander Physics",
+    "bundle_id": "com.elnemer.uptodown.lunarlander2d",
+    "perms": [],
+    "bg_audio": false
+  },
+  "palettegrab": {
+    "slug": "palettegrab",
+    "name_ar": "استخراج باليت الألوان من الصور",
+    "name_en": "Photo Color Palette & HEX Lab",
+    "bundle_id": "com.elnemer.uptodown.palettegrab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "aspectcrop": {
+    "slug": "aspectcrop",
+    "name_ar": "ضبط أبعاد الصور والخلفية الضبابية",
+    "name_en": "Social Aspect Ratio & Blur Fit",
+    "bundle_id": "com.elnemer.uptodown.aspectcrop",
+    "perms": [],
+    "bg_audio": false
+  },
+  "signdrawpad": {
+    "slug": "signdrawpad",
+    "name_ar": "لوحة التوقيع الإلكتروني الشفاف PNG",
+    "name_en": "Transparent Signature PNG Pad",
+    "bundle_id": "com.elnemer.uptodown.signdrawpad",
+    "perms": [],
+    "bg_audio": false
+  },
+  "gridmaker9": {
+    "slug": "gridmaker9",
+    "name_ar": "تقطيع صور البانوراما للانستغرام",
+    "name_en": "Panorama Swipe Carousel Cutter",
+    "bundle_id": "com.elnemer.uptodown.gridmaker9",
+    "perms": [],
+    "bg_audio": false
+  },
+  "duotonefx": {
+    "slug": "duotonefx",
+    "name_ar": "فلاتر الديوتون والسايبر للصور",
+    "name_en": "Duotone & Cyberpunk Photo Lab",
+    "bundle_id": "com.elnemer.uptodown.duotonefx",
+    "perms": [],
+    "bg_audio": false
+  },
+  "passgenvault": {
+    "slug": "passgenvault",
+    "name_ar": "مولد كلمات المرور عالية التشفير",
+    "name_en": "Diceware & Entropy Passphrase",
+    "bundle_id": "com.elnemer.uptodown.passgenvault",
+    "perms": [],
+    "bg_audio": false
+  },
+  "subnetcidr": {
+    "slug": "subnetcidr",
+    "name_ar": "حاسبة الشبكات الفرعية وعناوين IP",
+    "name_en": "IPv4 Subnet & CIDR Mask Calc",
+    "bundle_id": "com.elnemer.uptodown.subnetcidr",
+    "perms": [],
+    "bg_audio": false
+  },
+  "base64jwt": {
+    "slug": "base64jwt",
+    "name_ar": "فاحص JWT ومحول الترميز بدون نت",
+    "name_en": "JWT, Base64 & URL Codec Lab",
+    "bundle_id": "com.elnemer.uptodown.base64jwt",
+    "perms": [],
+    "bg_audio": false
+  },
+  "cronexprlab": {
+    "slug": "cronexprlab",
+    "name_ar": "مختبر جداول كرون والتوقيت الزمني",
+    "name_en": "Cron Schedule & Epoch Time Lab",
+    "bundle_id": "com.elnemer.uptodown.cronexprlab",
+    "perms": [],
+    "bg_audio": false
+  },
+  "chmodascii": {
+    "slug": "chmodascii",
+    "name_ar": "حاسبة صلاحيات لينكس وجدول ASCII",
+    "name_en": "Linux Chmod, ASCII & Hex Ref",
+    "bundle_id": "com.elnemer.uptodown.chmodascii",
+    "perms": [],
+    "bg_audio": false
+  },
+  "compoundfire": {
+    "slug": "compoundfire",
+    "name_ar": "حاسبة الفائدة المركبة والحرية المالية",
+    "name_en": "Compound Interest & FIRE Calc",
+    "bundle_id": "com.elnemer.uptodown.compoundfire",
+    "perms": [],
+    "bg_audio": false
+  },
+  "loanamortize": {
+    "slug": "loanamortize",
+    "name_ar": "جدول سداد القروض والتمويل العقاري",
+    "name_en": "Mortgage & Loan Payoff Table",
+    "bundle_id": "com.elnemer.uptodown.loanamortize",
+    "perms": [],
+    "bg_audio": false
+  },
+  "profitmargin": {
+    "slug": "profitmargin",
+    "name_ar": "حاسبة هامش الربح والضريبة للتجار",
+    "name_en": "Retail Markup, Margin & VAT",
+    "bundle_id": "com.elnemer.uptodown.profitmargin",
+    "perms": [],
+    "bg_audio": false
+  },
+  "splitbilltip": {
+    "slug": "splitbilltip",
+    "name_ar": "تقسيم فاتورة المطعم والخدمة",
+    "name_en": "Restaurant Bill & Tip Splitter",
+    "bundle_id": "com.elnemer.uptodown.splitbilltip",
+    "perms": [],
+    "bg_audio": false
+  },
+  "freelancerate": {
+    "slug": "freelancerate",
+    "name_ar": "حاسبة تسعير ساعة العمل الحر",
+    "name_en": "Freelance Hourly Rate Planner",
+    "bundle_id": "com.elnemer.uptodown.freelancerate",
+    "perms": [],
+    "bg_audio": false
+  },
+  "resistorcolor": {
+    "slug": "resistorcolor",
+    "name_ar": "ألوان المقاومات وقانون أوم الإلكتروني",
+    "name_en": "Resistor Color Code & Ohm Lab",
+    "bundle_id": "com.elnemer.uptodown.resistorcolor",
+    "perms": [],
+    "bg_audio": false
+  },
+  "periodicquiz": {
+    "slug": "periodicquiz",
+    "name_ar": "الجدول الدوري وحساب الكتلة المولية",
+    "name_en": "Periodic Table & Molar Mass",
+    "bundle_id": "com.elnemer.uptodown.periodicquiz",
+    "perms": [],
+    "bg_audio": false
+  },
+  "romanbinary": {
+    "slug": "romanbinary",
+    "name_ar": "محول الأنظمة العددية والأرقام الرومانية",
+    "name_en": "Roman, Binary & Base-36 Calc",
+    "bundle_id": "com.elnemer.uptodown.romanbinary",
+    "perms": [],
+    "bg_audio": false
+  },
+  "bmibodyfat": {
+    "slug": "bmibodyfat",
+    "name_ar": "حاسبة نسبة الدهون والوزن المثالي",
+    "name_en": "Navy Body Fat, BMI & Ideal Wt",
+    "bundle_id": "com.elnemer.uptodown.bmibodyfat",
+    "perms": [],
+    "bg_audio": false
+  },
+  "hiittabata": {
+    "slug": "hiittabata",
+    "name_ar": "مؤقت تمارين تاباتا والكارديو الصوتي",
+    "name_en": "Tabata & HIIT Interval Beeper",
+    "bundle_id": "com.elnemer.uptodown.hiittabata",
+    "perms": [],
+    "bg_audio": false
+  },
+  "runpacecalc": {
+    "slug": "runpacecalc",
+    "name_ar": "حاسبة سرعة الجري وأزمنة الماراثون",
+    "name_en": "Running Pace, Splits & Finish",
+    "bundle_id": "com.elnemer.uptodown.runpacecalc",
+    "perms": [],
+    "bg_audio": false
+  },
+  "caffeinehalf": {
+    "slug": "caffeinehalf",
+    "name_ar": "متتبع الكافيين وجودة النوم الليلي",
+    "name_en": "Caffeine Half-Life & Sleep Log",
+    "bundle_id": "com.elnemer.uptodown.caffeinehalf",
+    "perms": [],
+    "bg_audio": false
+  },
+  "eyebreak2020": {
+    "slug": "eyebreak2020",
+    "name_ar": "حماية العين وقاعدة ٢٠-٢٠-٢٠",
+    "name_en": "20-20-20 Eye Care Rest Timer",
+    "bundle_id": "com.elnemer.uptodown.eyebreak2020",
+    "perms": [],
+    "bg_audio": false
+  },
+  "decisionmatrix": {
+    "slug": "decisionmatrix",
+    "name_ar": "مصفوفة اتخاذ القرارات الذكية",
+    "name_en": "Weighted Pros & Cons Matrix",
+    "bundle_id": "com.elnemer.uptodown.decisionmatrix",
+    "perms": [],
+    "bg_audio": false
+  },
+  "matrixquad": {
+    "slug": "matrixquad",
+    "name_ar": "مصفوفة الأولويات الأربع للمهام",
+    "name_en": "4-Quadrant Priority Task Board",
+    "bundle_id": "com.elnemer.uptodown.matrixquad",
+    "perms": [],
+    "bg_audio": false
   }
 }
